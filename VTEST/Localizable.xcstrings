@@ -1,0 +1,5514 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "1 minute" : {
+      "comment" : "Default auto-lock duration.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "1 Minute"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 minute"
+          }
+        }
+      }
+    },
+    "2 minutes" : {
+      "comment" : "Auto-lock duration.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "2 Minuten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2 minutes"
+          }
+        }
+      }
+    },
+    "30 seconds" : {
+      "comment" : "Auto-lock duration.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "30 Sekunden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 seconds"
+          }
+        }
+      }
+    },
+    "5 minutes" : {
+      "comment" : "Longest auto-lock duration.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "5 Minuten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5 minutes"
+          }
+        }
+      }
+    },
+    "A private space for your photos and videos, encrypted on this device." : {
+      "comment" : "Welcome page introduction to local encrypted storage.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dein privater Ort für Fotos und Videos. Alles wird auf diesem Gerät verschlüsselt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A private space for your photos and videos, encrypted on this device."
+          }
+        }
+      }
+    },
+    "Accept only items you recognize. Verified copies will be added to this vault. Existing copies are skipped." : {
+      "comment" : "Destination approval.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nimm nur bekannte Objekte an. Geprüfte Kopien werden diesem Tresor hinzugefügt. Vorhandene Kopien werden übersprungen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accept only items you recognize. Verified copies will be added to this vault. Existing copies are skipped."
+          }
+        }
+      }
+    },
+    "Add a photo or video to keep an encrypted copy on this device." : {
+      "comment" : "Empty library instructions",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Füge ein Foto oder Video hinzu, um eine verschlüsselte Kopie auf diesem Gerät zu sichern."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add a photo or video to keep an encrypted copy on this device."
+          }
+        }
+      }
+    },
+    "Add media first." : {
+      "comment" : "A source must contain items.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Füge zuerst Medien hinzu."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add media first."
+          }
+        }
+      }
+    },
+    "After you verify your identity, the vault will be erased. This can’t be undone." : {
+      "comment" : "Final confirmation before device owner authentication",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sobald du deine Identität bestätigt hast, wird der Tresor gelöscht. Das kann nicht rückgängig gemacht werden."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After you verify your identity, the vault will be erased. This can’t be undone."
+          }
+        }
+      }
+    },
+    "All" : {
+      "comment" : "Library filter including all media",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alle"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All"
+          }
+        }
+      }
+    },
+    "All Items" : {
+      "comment" : "Vault sidebar and list title including all media",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alle Objekte"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All Items"
+          }
+        }
+      }
+    },
+    "Allow Local Network access. Keep both apps open and your devices close together." : {
+      "comment" : "Local network instructions.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Erlaube den Zugriff auf das lokale Netzwerk. Lass beide Apps geöffnet und halte die Geräte nah beieinander."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow Local Network access. Keep both apps open and your devices close together."
+          }
+        }
+      }
+    },
+    "Allow camera access in Settings to take a photo or video." : {
+      "comment" : "Camera denied",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Erlaube in den Einstellungen den Kamerazugriff, um Fotos oder Videos aufzunehmen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow camera access in Settings to take a photo or video."
+          }
+        }
+      }
+    },
+    "Allow camera access in System Settings to take a photo or video." : {
+      "comment" : "Mac camera access denied",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Erlaube den Kamerazugriff in den Systemeinstellungen, um Fotos oder Videos aufzunehmen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow camera access in System Settings to take a photo or video."
+          }
+        }
+      }
+    },
+    "Allow microphone access in Settings to record video with sound. You can still take photos." : {
+      "comment" : "Microphone permission denied",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Erlaube in den Einstellungen den Mikrofonzugriff, um Videos mit Ton aufzunehmen. Fotos kannst du weiterhin aufnehmen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow microphone access in Settings to record video with sound. You can still take photos."
+          }
+        }
+      }
+    },
+    "Allow microphone access in System Settings to record video with sound. You can still take photos." : {
+      "comment" : "Mac capture permission error.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Erlaube den Mikrofonzugriff in den Systemeinstellungen, um Videos mit Ton aufzunehmen. Fotos kannst du weiterhin aufnehmen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow microphone access in System Settings to record video with sound. You can still take photos."
+          }
+        }
+      }
+    },
+    "Already in vault" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bereits im Tresor"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Already in vault"
+          }
+        }
+      }
+    },
+    "An existing item couldn’t be checked for duplicates. Keep your originals and try a different vault." : {
+      "comment" : "Destination index failed.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ein vorhandenes Objekt konnte nicht auf Duplikate geprüft werden. Bewahre die Originale auf und versuche es mit einem anderen Tresor."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An existing item couldn’t be checked for duplicates. Keep your originals and try a different vault."
+          }
+        }
+      }
+    },
+    "Anyone who can see your screen can see an open item. Some screenshots may capture content. You can manage permissions in Settings." : {
+      "comment" : "Privacy policy disclosure about visible media and controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wer deinen Bildschirm sehen kann, sieht auch geöffnete Fotos und Videos. Diese können auf Bildschirmfotos sichtbar sein. Zugriffsrechte kannst du in den Einstellungen verwalten."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anyone who can see your screen can see an open item. Some screenshots may capture content. You can manage permissions in Settings."
+          }
+        }
+      }
+    },
+    "Anyone with the backup file and its recovery key can read the saved items without your device, password or biometrics. Keep the key separate from the file. Support can’t replace it." : {
+      "comment" : "Explains independent access to an encrypted backup.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wer die Backup-Datei und den Wiederherstellungsschlüssel hat, kann die gesicherten Dateien ohne dein Gerät, dein Passwort oder deine biometrische Bestätigung öffnen. Bewahre den Schlüssel getrennt von der Datei auf. Der Support kann ihn nicht ersetzen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anyone with the backup file and its recovery key can read the saved items without your device, password or biometrics. Keep the key separate from the file. Support can’t replace it."
+          }
+        }
+      }
+    },
+    "At least 8 characters" : {
+      "comment" : "Password checklist, minimum length",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mindestens 8 Zeichen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At least 8 characters"
+          }
+        }
+      }
+    },
+    "At least one number" : {
+      "comment" : "Password checklist, numeral requirement",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mindestens eine Ziffer"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At least one number"
+          }
+        }
+      }
+    },
+    "Authorize vault transfer" : {
+      "comment" : "Verify the current password and biometrics before copying or restoring items.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tresorübertragung erlauben"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Authorize vault transfer"
+          }
+        }
+      }
+    },
+    "Auto-Lock" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Automatische Sperre"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auto-Lock"
+          }
+        }
+      }
+    },
+    "Back" : {
+      "comment" : "Button returning to the previous vault setup step.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zurück"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back"
+          }
+        }
+      }
+    },
+    "Backup saved" : {
+      "comment" : "Document picker confirmed the save.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Backup gesichert"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup saved"
+          }
+        }
+      }
+    },
+    "Backups are manual. There’s no password recovery. Losing this Mac, changing enrolled fingerprints or removing your login password can lock you out permanently." : {
+      "comment" : "Mac setup warning about irreversible loss of access.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Erstelle Backups selbst. Dein Passwort lässt sich nicht wiederherstellen. Wenn du diesen Mac verlierst, gespeicherte Fingerabdrücke änderst oder dein Anmeldepasswort entfernst, kannst du den Zugriff dauerhaft verlieren."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backups are manual. There’s no password recovery. Losing this Mac, changing enrolled fingerprints or removing your login password can lock you out permanently."
+          }
+        }
+      }
+    },
+    "Backups are manual. There’s no password recovery. Losing this device, changing enrolled biometrics or removing your passcode can lock you out permanently." : {
+      "comment" : "Setup warning about irreversible loss of access, shown before creating a vault.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Erstelle Backups selbst. Dein Passwort lässt sich nicht wiederherstellen. Wenn du dieses Gerät verlierst, Face ID oder Touch ID änderst oder den Gerätecode entfernst, kannst du den Zugriff dauerhaft verlieren."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backups are manual. There’s no password recovery. Losing this device, changing enrolled biometrics or removing your passcode can lock you out permanently."
+          }
+        }
+      }
+    },
+    "Before you start" : {
+      "comment" : "Learn More heading for loss of access warning.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bevor du loslegst"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Before you start"
+          }
+        }
+      }
+    },
+    "Camera" : {
+      "comment" : "Title of the camera failure alert",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kamera"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camera"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "comment" : "Dismiss a confirmation without performing its action",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Abbrechen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "Cancel capture" : {
+      "comment" : "Close the camera or ask before discarding a recording.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aufnahme abbrechen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel capture"
+          }
+        }
+      }
+    },
+    "Capture in the vault" : {
+      "comment" : "Guide heading for direct capture.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Im Tresor aufnehmen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capture in the vault"
+          }
+        }
+      }
+    },
+    "Capture was interrupted. The unfinished recording was discarded." : {
+      "comment" : "Camera interruption alert",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die Aufnahme wurde unterbrochen und verworfen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capture was interrupted. The unfinished recording was discarded."
+          }
+        }
+      }
+    },
+    "Change Password" : {
+      "comment" : "Settings link, password form title and submit action",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Passwort ändern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change Password"
+          }
+        }
+      }
+    },
+    "Change your vault password" : {
+      "comment" : "Biometric prompt for password change",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tresorpasswort ändern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change your vault password"
+          }
+        }
+      }
+    },
+    "Changing enrolled biometrics or removing your passcode can permanently lock you out. Make a backup first in Transfer & Backup." : {
+      "comment" : "Settings warning about device-bound keys",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wenn du Face ID oder Touch ID änderst oder den Gerätecode entfernst, kannst du den Zugriff dauerhaft verlieren. Erstelle vorher unter „Übertragung & Backup“ ein Backup."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changing enrolled biometrics or removing your passcode can permanently lock you out. Make a backup first in Transfer & Backup."
+          }
+        }
+      }
+    },
+    "Changing this password won’t affect existing backups or copies on other devices." : {
+      "comment" : "Clarify the scope of a local vault password change.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Das neue Passwort hat keine Auswirkungen auf vorhandene Backups oder Kopien auf anderen Geräten."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changing this password won’t affect existing backups or copies on other devices."
+          }
+        }
+      }
+    },
+    "Changing your fingerprints or losing access to this Mac can permanently lock you out. Make a backup first in Transfer & Backup." : {
+      "comment" : "Settings warning about hardware-bound keys on Mac",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wenn du gespeicherte Fingerabdrücke änderst oder keinen Zugriff mehr auf diesen Mac hast, kann der Tresor dauerhaft gesperrt bleiben. Erstelle vorher unter „Übertragung & Backup“ ein Backup."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changing your fingerprints or losing access to this Mac can permanently lock you out. Make a backup first in Transfer & Backup."
+          }
+        }
+      }
+    },
+    "Changing your password, deleting an item or erasing the vault leaves originals, existing backups and copies on other devices untouched." : {
+      "comment" : "Privacy policy clarifying that external copies survive local changes.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wenn du dein Passwort änderst, eine Datei löschst oder den Tresor löschst, bleiben Originale, vorhandene Backups und Kopien auf anderen Geräten unverändert."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changing your password, deleting an item or erasing the vault leaves originals, existing backups and copies on other devices untouched."
+          }
+        }
+      }
+    },
+    "Characters: %lld / 64" : {
+      "comment" : "Number of recovery key digits entered.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zeichen: %lld / 64"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Characters: %lld / 64"
+          }
+        }
+      }
+    },
+    "Check the other device for the unconfirmed item before trying again." : {
+      "comment" : "A peer disconnected before its receipt arrived.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prüfe vor einem erneuten Versuch, ob das unbestätigte Objekt auf dem anderen Gerät angekommen ist."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check the other device for the unconfirmed item before trying again."
+          }
+        }
+      }
+    },
+    "Check the password requirements." : {
+      "comment" : "Setup validation failure",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prüfe die Passwortanforderungen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check the password requirements."
+          }
+        }
+      }
+    },
+    "Check the recovery key and use the original, complete backup file." : {
+      "comment" : "Archive authentication or format error.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prüfe den Wiederherstellungsschlüssel und verwende die vollständige Originaldatei des Backups."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check the recovery key and use the original, complete backup file."
+          }
+        }
+      }
+    },
+    "Check your saved key" : {
+      "comment" : "Verify the backup key before creating a backup.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prüfe den notierten Schlüssel"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check your saved key"
+          }
+        }
+      }
+    },
+    "Checking backup…" : {
+      "comment" : "Authenticating all archive records.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Backup wird geprüft…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checking backup…"
+          }
+        }
+      }
+    },
+    "Checking vault…" : {
+      "comment" : "Launch progress while checking credentials",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tresor wird geprüft …"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checking vault…"
+          }
+        }
+      }
+    },
+    "Choose Backup" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Backup auswählen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose Backup"
+          }
+        }
+      }
+    },
+    "Choose Password" : {
+      "comment" : "Proceed after acknowledging permanent loss of vault access.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Passwort wählen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose Password"
+          }
+        }
+      }
+    },
+    "Choose Receive Nearby on the other device. Show a code on one screen and scan it with the other camera." : {
+      "comment" : "Steps on the sender.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle auf dem anderen Gerät „In der Nähe empfangen“. Zeige auf einem Gerät den Code an und scanne ihn mit der Kamera des anderen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose Receive Nearby on the other device. Show a code on one screen and scan it with the other camera."
+          }
+        }
+      }
+    },
+    "Choose Scan Their Code on the other device. This code expires in two minutes. Keep it private." : {
+      "comment" : "QR code privacy and validity.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle auf dem anderen Gerät „Anderen Code scannen“. Dieser Code ist zwei Minuten gültig. Halte ihn geheim."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose Scan Their Code on the other device. This code expires in two minutes. Keep it private."
+          }
+        }
+      }
+    },
+    "Choose Send Nearby on the other device. Show a code on one screen and scan it with the other camera." : {
+      "comment" : "Steps on the receiver.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle auf dem anderen Gerät „In der Nähe senden“. Zeige auf einem Gerät den Code an und scanne ihn mit der Kamera des anderen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose Send Nearby on the other device. Show a code on one screen and scan it with the other camera."
+          }
+        }
+      }
+    },
+    "Choose Send on one device and Receive on the other." : {
+      "comment" : "Nearby roles must differ.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle auf einem Gerät „In der Nähe senden“ und auf dem anderen „In der Nähe empfangen“."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose Send on one device and Receive on the other."
+          }
+        }
+      }
+    },
+    "Choose a .petalvault file. You’ll need its recovery key. Your existing items stay in place." : {
+      "comment" : "Restore adds files and does not erase the vault.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle eine .petalvault-Datei aus. Du brauchst den zugehörigen Wiederherstellungsschlüssel. Deine vorhandenen Objekte bleiben erhalten."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a .petalvault file. You’ll need its recovery key. Your existing items stay in place."
+          }
+        }
+      }
+    },
+    "Choose a different password." : {
+      "comment" : "Password change requires a new value",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle ein anderes Passwort."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a different password."
+          }
+        }
+      }
+    },
+    "Choose a photo up to 64 MB and 100 megapixels, with no side longer than 32,768 pixels." : {
+      "comment" : "Size limits for still photos",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle ein Foto mit maximal 64 MB und 100 Megapixeln. Keine Seite darf länger als 32 768 Pixel sein."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a photo up to 64 MB and 100 megapixels, with no side longer than 32,768 pixels."
+          }
+        }
+      }
+    },
+    "Choose a playable video or a still image up to 64 MB, 100 megapixels and 32,768 pixels per side. Download the original first if an iCloud import fails." : {
+      "comment" : "Help answer about supported still photo sizes, video playability and iCloud downloads.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle ein abspielbares Video oder ein Foto mit maximal 64 MB, 100 Megapixeln und 32 768 Pixeln pro Seite. Falls der Import aus iCloud fehlschlägt, lade zuerst das Original herunter."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a playable video or a still image up to 64 MB, 100 megapixels and 32,768 pixels per side. Download the original first if an iCloud import fails."
+          }
+        }
+      }
+    },
+    "Choose fewer items. A transfer can include up to 5,000 items, 64 GiB per video and 512 GiB in total." : {
+      "comment" : "Transfer size limits.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle weniger Objekte aus. Pro Übertragung sind bis zu 5.000 Objekte, 64 GiB pro Video und insgesamt 512 GiB möglich."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose fewer items. A transfer can include up to 5,000 items, 64 GiB per video and 512 GiB in total."
+          }
+        }
+      }
+    },
+    "Choose items" : {
+      "comment" : "Select the source files.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Objekte auswählen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose items"
+          }
+        }
+      }
+    },
+    "Choose photos or videos to encrypt in your vault. The originals stay in Photos." : {
+      "comment" : "Clarifies the separate copy left in Photos.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle Fotos oder Videos für deinen Tresor aus. Die Kopien werden verschlüsselt, die Originale bleiben in „Fotos“."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose photos or videos to encrypt in your vault. The originals stay in Photos."
+          }
+        }
+      }
+    },
+    "Choose up to 5,000 items at a time." : {
+      "comment" : "Transfer item count limit.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle bis zu 5.000 Objekte auf einmal aus."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose up to 5,000 items at a time."
+          }
+        }
+      }
+    },
+    "Choose where to save the encrypted backup. Keep the key in a different place." : {
+      "comment" : "Archive ready to export.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle einen Speicherort für das verschlüsselte Backup. Bewahre den Schlüssel getrennt davon auf."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose where to save the encrypted backup. Keep the key in a different place."
+          }
+        }
+      }
+    },
+    "Clear Selection" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Auswahl aufheben"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Selection"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "comment" : "Dismiss the secure media viewer",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Schließen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        }
+      }
+    },
+    "Compare all six digits on both screens. If the numbers differ or you can’t see both devices, cancel." : {
+      "comment" : "Mandatory out of band comparison.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vergleiche alle sechs Ziffern auf beiden Bildschirmen. Brich ab, wenn sie sich unterscheiden oder du nicht beide Geräte sehen kannst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compare all six digits on both screens. If the numbers differ or you can’t see both devices, cancel."
+          }
+        }
+      }
+    },
+    "Confirm password" : {
+      "comment" : "Label for retyping the vault password.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Passwort bestätigen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirm password"
+          }
+        }
+      }
+    },
+    "Confirm the connection and review the transfer on both screens." : {
+      "comment" : "Both peers must consent before sending.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bestätige die Verbindung und prüfe die Übertragung auf beiden Bildschirmen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirm the connection and review the transfer on both screens."
+          }
+        }
+      }
+    },
+    "Confirm your vault password" : {
+      "comment" : "Prompt for the current vault password.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bestätige dein Tresorpasswort"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirm your vault password"
+          }
+        }
+      }
+    },
+    "Connect your devices" : {
+      "comment" : "Choose which device scans the code.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Verbinde deine Geräte"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connect your devices"
+          }
+        }
+      }
+    },
+    "Connection lost. Keep both apps open, check Local Network access and Wi-Fi, then pair again." : {
+      "comment" : "Local transfer error.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Verbindung unterbrochen. Lass beide Apps geöffnet, prüfe den Zugriff auf das lokale Netzwerk und WLAN und kopple die Geräte erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connection lost. Keep both apps open, check Local Network access and Wi-Fi, then pair again."
+          }
+        }
+      }
+    },
+    "Contact" : {
+      "comment" : "Heading for the contact section in the privacy policy.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kontakt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contact"
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "comment" : "Button to advance to the next illustrated step.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Weiter"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
+          }
+        }
+      }
+    },
+    "Copied" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopiert"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copied"
+          }
+        }
+      }
+    },
+    "Copied. Paste into your password manager now. Return within five minutes and unlock to confirm the saved key." : {
+      "comment" : "Leaving the vault suspends only this key confirmation.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopiert. Füge den Schlüssel jetzt in deinen Passwortmanager ein. Kehre innerhalb von fünf Minuten zurück und entsperre den Tresor, um den gesicherten Schlüssel zu bestätigen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copied. Paste into your password manager now. Return within five minutes and unlock to confirm the saved key."
+          }
+        }
+      }
+    },
+    "Copies are independent. Changing your password or erasing this vault won’t delete them." : {
+      "comment" : "Explain independent copies.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopien bleiben auch dann erhalten, wenn du dein Passwort änderst oder diesen Tresor löschst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copies are independent. Changing your password or erasing this vault won’t delete them."
+          }
+        }
+      }
+    },
+    "Copies to this device’s clipboard for one minute. Clipboard apps may keep a copy." : {
+      "comment" : "Warn before copying a recovery key.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Der Schlüssel bleibt eine Minute lang in der Zwischenablage dieses Geräts. Andere Apps können eine Kopie behalten."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copies to this device’s clipboard for one minute. Clipboard apps may keep a copy."
+          }
+        }
+      }
+    },
+    "Copy Recovery Key" : {
+      "comment" : "Explicitly copy a private backup key.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wiederherstellungsschlüssel kopieren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy Recovery Key"
+          }
+        }
+      }
+    },
+    "Copy selected items to another vault." : {
+      "comment" : "Explain nearby sending.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopiere ausgewählte Objekte in einen anderen Tresor."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy selected items to another vault."
+          }
+        }
+      }
+    },
+    "Copy this private item" : {
+      "comment" : "Separate biometric check for each item leaving the vault.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dieses private Objekt kopieren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy this private item"
+          }
+        }
+      }
+    },
+    "Copying between vaults…" : {
+      "comment" : "Active nearby transfer.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Objekte werden in den anderen Tresor kopiert…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copying between vaults…"
+          }
+        }
+      }
+    },
+    "Couldn’t access the vault keys. Unlock your device and try again." : {
+      "comment" : "Keychain or Secure Enclave operation failed",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Auf die Tresorschlüssel konnte nicht zugegriffen werden. Entsperre dein Gerät und versuche es erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t access the vault keys. Unlock your device and try again."
+          }
+        }
+      }
+    },
+    "Couldn’t change password" : {
+      "comment" : "Title of the error alert on the password form",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Passwort konnte nicht geändert werden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t change password"
+          }
+        }
+      }
+    },
+    "Couldn’t complete this action. Check available storage and try again." : {
+      "comment" : "Fallback error without exposing system file paths",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die Aktion konnte nicht abgeschlossen werden. Prüfe den freien Speicherplatz und versuche es erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t complete this action. Check available storage and try again."
+          }
+        }
+      }
+    },
+    "Couldn’t create a code. Cancel and try again." : {
+      "comment" : "QR rendering failed.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Der Code konnte nicht erstellt werden. Brich ab und versuche es erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t create a code. Cancel and try again."
+          }
+        }
+      }
+    },
+    "Couldn’t encrypt this item." : {
+      "comment" : "Import error",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Das Objekt konnte nicht verschlüsselt werden."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t encrypt this item."
+          }
+        }
+      }
+    },
+    "Couldn’t finish the transfer. Check the source files and available storage." : {
+      "comment" : "Safe transfer failure without device or file details.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Übertragung fehlgeschlagen. Prüfe die Quelldateien und den verfügbaren Speicherplatz."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t finish the transfer. Check the source files and available storage."
+          }
+        }
+      }
+    },
+    "Couldn’t open this item. It may be damaged." : {
+      "comment" : "Media integrity error",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Das Objekt konnte nicht geöffnet werden. Es ist möglicherweise beschädigt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t open this item. It may be damaged."
+          }
+        }
+      }
+    },
+    "Couldn’t record this video. Check available storage and try again." : {
+      "comment" : "Video encoding or encrypted storage failed",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Das Video konnte nicht aufgenommen werden. Prüfe den freien Speicherplatz und versuche es erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t record this video. Check available storage and try again."
+          }
+        }
+      }
+    },
+    "Couldn’t resume this backup. Start again and save the new key." : {
+      "comment" : "Backup selection missing or handoff timed out.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Das Backup konnte nicht fortgesetzt werden. Starte erneut und sichere den neuen Schlüssel."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t resume this backup. Start again and save the new key."
+          }
+        }
+      }
+    },
+    "Couldn’t save the encrypted copy. Try again." : {
+      "comment" : "Failed to write a vault item.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die verschlüsselte Kopie konnte nicht gesichert werden. Versuche es erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t save the encrypted copy. Try again."
+          }
+        }
+      }
+    },
+    "Couldn’t verify this pairing. Start again with a fresh code on the other device." : {
+      "comment" : "Pairing failed or expired.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopplung fehlgeschlagen. Starte mit einem neuen Code auf dem anderen Gerät erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t verify this pairing. Start again with a fresh code on the other device."
+          }
+        }
+      }
+    },
+    "Couldn’t verify your password or biometrics. Try again." : {
+      "comment" : "Failed vault authentication",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dein Passwort oder deine Identität konnte nicht bestätigt werden. Versuche es erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t verify your password or biometrics. Try again."
+          }
+        }
+      }
+    },
+    "Create Backup" : {
+      "comment" : "Start an encrypted file backup.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Backup erstellen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Backup"
+          }
+        }
+      }
+    },
+    "Create Vault" : {
+      "comment" : "Button to create a new vault with biometric authentication.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tresor erstellen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Vault"
+          }
+        }
+      }
+    },
+    "Create a password" : {
+      "comment" : "Title of the password step during first setup.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Passwort erstellen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create a password"
+          }
+        }
+      }
+    },
+    "Create or unlock a vault on each device. In Transfer & Backup, choose Send Nearby on one device and Receive Nearby on the other. Scan the private QR code and confirm only if all six digits match. Approve on both screens. Check the copies before retiring your old device." : {
+      "comment" : "Describe pairing and independent copies between vaults.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Erstelle oder öffne auf beiden Geräten einen Tresor. Wähle unter „Übertragung & Backup“ auf einem Gerät „In der Nähe senden“ und auf dem anderen „In der Nähe empfangen“. Scanne den privaten QR-Code und bestätige nur, wenn alle sechs Ziffern übereinstimmen. Stimme auf beiden Geräten zu. Prüfe die Kopien, bevor du dein altes Gerät abgibst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create or unlock a vault on each device. In Transfer & Backup, choose Send Nearby on one device and Receive Nearby on the other. Scan the private QR code and confirm only if all six digits match. Approve on both screens. Check the copies before retiring your old device."
+          }
+        }
+      }
+    },
+    "Create or unlock a vault. In Transfer & Backup, choose Restore Backup. Select the .petalvault file, enter its recovery key and confirm after verification. Items already in this vault are skipped. A recovery key can’t unlock your vault or reset your password." : {
+      "comment" : "Help answer distinguishing media restore from password recovery.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Erstelle oder öffne einen Tresor. Wähle unter „Übertragung & Backup“ die Option „Backup wiederherstellen“. Wähle die .petalvault-Datei aus, gib den zugehörigen Wiederherstellungsschlüssel ein und bestätige nach der Prüfung. Vorhandene Dateien werden übersprungen. Der Schlüssel kann weder den Tresor entsperren noch dein Passwort zurücksetzen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create or unlock a vault. In Transfer & Backup, choose Restore Backup. Select the .petalvault file, enter its recovery key and confirm after verification. Items already in this vault are skipped. A recovery key can’t unlock your vault or reset your password."
+          }
+        }
+      }
+    },
+    "Create your private vault" : {
+      "comment" : "Biometric prompt on first setup",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Privaten Tresor erstellen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create your private vault"
+          }
+        }
+      }
+    },
+    "Current password" : {
+      "comment" : "Existing password field and form section",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aktuelles Passwort"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Current password"
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "comment" : "Swipe action and confirmation to remove one vault item",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Löschen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete"
+          }
+        }
+      }
+    },
+    "Delete from vault?" : {
+      "comment" : "Title of single-item deletion alert",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aus dem Tresor löschen?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete from vault?"
+          }
+        }
+      }
+    },
+    "Discard Recording" : {
+      "comment" : "Destructive action discarding the ongoing recording.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aufnahme verwerfen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discard Recording"
+          }
+        }
+      }
+    },
+    "Discard this recording?" : {
+      "comment" : "Confirmation title when closing the camera while recording.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Diese Aufnahme verwerfen?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discard this recording?"
+          }
+        }
+      }
+    },
+    "Do the numbers match?" : {
+      "comment" : "Confirm the paired connection.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Stimmen die Zahlen überein?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do the numbers match?"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "comment" : "Dismiss vault settings",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fertig"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
+          }
+        }
+      }
+    },
+    "Email Support" : {
+      "comment" : "Action to compose a message to customer support.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "E-Mail an den Support"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email Support"
+          }
+        }
+      }
+    },
+    "Encrypting %lld of %lld…" : {
+      "comment" : "Import progress, current item and total",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Verschlüsseln … %1$lld von %2$lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Encrypting %1$lld of %2$lld…"
+          }
+        }
+      }
+    },
+    "Encrypting backup…" : {
+      "comment" : "Writing an encrypted archive.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Backup wird verschlüsselt…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Encrypting backup…"
+          }
+        }
+      }
+    },
+    "Enter all 64 characters (0–9 and A–F). Spaces and hyphens are optional." : {
+      "comment" : "Recovery key entry instructions.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gib alle 64 Zeichen ein (0–9 und A–F). Leerzeichen und Bindestriche sind optional."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter all 64 characters (0–9 and A–F). Spaces and hyphens are optional."
+          }
+        }
+      }
+    },
+    "Enter your password, then use Face ID or Touch ID to unlock." : {
+      "comment" : "Login instructions for the two required factors.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gib dein Passwort ein und entsperre den Tresor anschließend mit Face ID oder Touch ID."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter your password, then use Face ID or Touch ID to unlock."
+          }
+        }
+      }
+    },
+    "Enter your recovery key" : {
+      "comment" : "Unlock a backup.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gib deinen Wiederherstellungsschlüssel ein"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter your recovery key"
+          }
+        }
+      }
+    },
+    "Enter your vault password, then use Touch ID to unlock." : {
+      "comment" : "Mac login instructions for the two required factors.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gib dein Tresorpasswort ein und entsperre den Tresor mit Touch ID."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter your vault password, then use Touch ID to unlock."
+          }
+        }
+      }
+    },
+    "Erase Vault" : {
+      "comment" : "Destructive button that resets the entire vault",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tresor löschen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erase Vault"
+          }
+        }
+      }
+    },
+    "Erase all vault media and keys" : {
+      "comment" : "Device owner verification before reset",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alle Medien und Schlüssel des Tresors löschen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erase all vault media and keys"
+          }
+        }
+      }
+    },
+    "Erase this vault?" : {
+      "comment" : "Title of first reset warning",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Diesen Tresor löschen?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erase this vault?"
+          }
+        }
+      }
+    },
+    "Erasure didn’t finish. Some data may already be gone. Unlock your device and try erasing again." : {
+      "comment" : "Partial failure during full vault reset",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Der Löschvorgang wurde nicht abgeschlossen. Einige Daten sind möglicherweise schon gelöscht. Entsperre dein Gerät und versuche es erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erasure didn’t finish. Some data may already be gone. Unlock your device and try erasing again."
+          }
+        }
+      }
+    },
+    "Face ID or Touch ID is unavailable. Check your device settings." : {
+      "comment" : "Biometric access unavailable",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Face ID oder Touch ID ist nicht verfügbar. Prüfe die Einstellungen deines Geräts."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face ID or Touch ID is unavailable. Check your device settings."
+          }
+        }
+      }
+    },
+    "Forgot password?" : {
+      "comment" : "Login link explaining reset options",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Passwort vergessen?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Forgot password?"
+          }
+        }
+      }
+    },
+    "Free up space on this device and try again." : {
+      "comment" : "Insufficient local storage.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gib Speicherplatz auf diesem Gerät frei und versuche es erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Free up space on this device and try again."
+          }
+        }
+      }
+    },
+    "Help & Privacy" : {
+      "comment" : "Entry screen button to read the privacy policy and get support.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hilfe & Datenschutz"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Help & Privacy"
+          }
+        }
+      }
+    },
+    "Hide password" : {
+      "comment" : "Stop showing the password preview.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Passwort ausblenden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide password"
+          }
+        }
+      }
+    },
+    "How do I copy items to another device?" : {
+      "comment" : "Help question about transferring the vault to a different device.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wie kopiere ich Dateien auf ein anderes Gerät?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How do I copy items to another device?"
+          }
+        }
+      }
+    },
+    "How do I create a backup?" : {
+      "comment" : "Help question about manual backup.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wie erstelle ich ein Backup?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How do I create a backup?"
+          }
+        }
+      }
+    },
+    "How do I delete an item?" : {
+      "comment" : "Help question about deleting a single item from the vault.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wie lösche ich ein Objekt?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How do I delete an item?"
+          }
+        }
+      }
+    },
+    "How do I restore a backup?" : {
+      "comment" : "Help question about recovering selected media.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wie stelle ich ein Backup wieder her?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How do I restore a backup?"
+          }
+        }
+      }
+    },
+    "How it’s protected" : {
+      "comment" : "Title of the illustrated vault protection step.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "So schützt dich die App"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How it’s protected"
+          }
+        }
+      }
+    },
+    "I Saved My Key" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Schlüssel notiert"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I Saved My Key"
+          }
+        }
+      }
+    },
+    "I understand that if I forget my password, I’ll permanently lose anything stored only in this vault." : {
+      "comment" : "Required acknowledgment of permanent data loss.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ich verstehe, dass ich ohne mein Passwort alles unwiederbringlich verliere, was nur in diesem Tresor gespeichert ist."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I understand that if I forget my password, I’ll permanently lose anything stored only in this vault."
+          }
+        }
+      }
+    },
+    "If you email support, Pomper.Dev e.U. receives your address and what you send to respond to your request. Contact us about access or deletion of support correspondence." : {
+      "comment" : "Privacy policy covering optional email support.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wenn du dem Support eine E-Mail schreibst, erhält Pomper.Dev e.U. deine E-Mail-Adresse und den Inhalt deiner Nachricht, um deine Anfrage zu beantworten. Wende dich an uns, wenn du deine Supportkorrespondenz einsehen oder löschen lassen möchtest."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If you email support, Pomper.Dev e.U. receives your address and what you send to respond to your request. Contact us about access or deletion of support correspondence."
+          }
+        }
+      }
+    },
+    "Import a copy" : {
+      "comment" : "Guide heading for the system photo picker.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopie importieren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import a copy"
+          }
+        }
+      }
+    },
+    "Import a photo or video, or capture something new in your vault." : {
+      "comment" : "Suggest a first action after creating the vault.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Importiere ein Foto oder Video oder mache eine neue Aufnahme direkt im Tresor."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import a photo or video, or capture something new in your vault."
+          }
+        }
+      }
+    },
+    "Import complete" : {
+      "comment" : "VoiceOver confirmation after saving media",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Import abgeschlossen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import complete"
+          }
+        }
+      }
+    },
+    "Import from Photos" : {
+      "comment" : "Open the system Photos picker",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aus „Fotos“ importieren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import from Photos"
+          }
+        }
+      }
+    },
+    "Import stopped when your vault locked. Check which items were saved before trying again. Your originals are still in Photos." : {
+      "comment" : "Shown after unlocking following an interrupted Photos import",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Der Import wurde beim Sperren des Tresors unterbrochen. Prüfe vor einem neuen Versuch, welche Objekte bereits gesichert wurden. Die Originale sind weiterhin in „Fotos“."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import stopped when your vault locked. Check which items were saved before trying again. Your originals are still in Photos."
+          }
+        }
+      }
+    },
+    "Importing creates a separate copy. Originals stay in Photos and may sync through iCloud. Live Photos import as still images. Check each copy before making changes in Photos." : {
+      "comment" : "Help answer explaining the location of imported originals, iCloud and Live Photos.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Beim Import wird eine eigene Kopie erstellt. Die Originale bleiben in „Fotos“ und werden möglicherweise über iCloud synchronisiert. Von Live Photos wird nur das Standbild importiert. Prüfe jede Kopie, bevor du in „Fotos“ etwas änderst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importing creates a separate copy. Originals stay in Photos and may sync through iCloud. Live Photos import as still images. Check each copy before making changes in Photos."
+          }
+        }
+      }
+    },
+    "Importing protects the vault copy. The original stays in Photos and may sync with iCloud. Screenshots can also create copies outside the vault." : {
+      "comment" : "Explains the limits of protection outside the vault.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Beim Import wird die Kopie im Tresor geschützt. Das Original bleibt in „Fotos“ und kann mit iCloud synchronisiert werden. Auch Bildschirmfotos können Kopien außerhalb des Tresors erzeugen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importing protects the vault copy. The original stays in Photos and may sync with iCloud. Screenshots can also create copies outside the vault."
+          }
+        }
+      }
+    },
+    "In Transfer & Backup, choose Create Backup and select items. Save the new key on paper or copy it to a password manager. If you switch apps, return within five minutes, unlock and paste the saved key. Verify each item with biometrics, then choose where to save the encrypted file. Keep the key separately. Nothing is backed up automatically." : {
+      "comment" : "Help answer about creating a backup and storing its unique key.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle unter „Übertragen & Backup“ die Option „Backup erstellen“ und wähle Objekte aus. Notiere den neuen Schlüssel oder kopiere ihn in einen Passwortmanager. Kehre nach einem App-Wechsel innerhalb von fünf Minuten zurück, entsperre den Tresor und füge den gesicherten Schlüssel ein. Bestätige jedes Objekt biometrisch und wähle einen Speicherort für die verschlüsselte Datei. Bewahre den Schlüssel getrennt auf. Es gibt keine automatischen Backups."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In Transfer & Backup, choose Create Backup and select items. Save the new key on paper or copy it to a password manager. If you switch apps, return within five minutes, unlock and paste the saved key. Verify each item with biometrics, then choose where to save the encrypted file. Keep the key separately. Nothing is backed up automatically."
+          }
+        }
+      }
+    },
+    "Inactivity" : {
+      "comment" : "Section for the main vault timer.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Inaktivität"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inactivity"
+          }
+        }
+      }
+    },
+    "Item %lld of %lld" : {
+      "comment" : "Copy progress.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Objekt %lld von %lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Item %lld of %lld"
+          }
+        }
+      }
+    },
+    "Item unavailable" : {
+      "comment" : "Viewer heading for a photo or video that cannot be displayed.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Objekt nicht verfügbar"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Item unavailable"
+          }
+        }
+      }
+    },
+    "Items stay in the vault until you delete them or erase the vault. Erase Vault removes vault files and keys after confirmation and device authentication. Deleting the app can leave Keychain records behind." : {
+      "comment" : "Privacy policy explaining retention and reset.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Objekte bleiben im Tresor, bis du sie oder den gesamten Tresor löschst. Mit „Tresor löschen“ entfernst du nach der Bestätigung und Identitätsprüfung alle Tresordateien und Schlüssel. Beim Löschen der App können Einträge im Schlüsselbund zurückbleiben."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Items stay in the vault until you delete them or erase the vault. Erase Vault removes vault files and keys after confirmation and device authentication. Deleting the app can leave Keychain records behind."
+          }
+        }
+      }
+    },
+    "Keep Recording" : {
+      "comment" : "Cancel the dialog and keep recording the video.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Weiter aufnehmen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep Recording"
+          }
+        }
+      }
+    },
+    "Keep Unlocked During Playback" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bei Wiedergabe entsperrt lassen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep Unlocked During Playback"
+          }
+        }
+      }
+    },
+    "Keep both apps open. Nearby pairing and copying pause the usual idle timer. A code expires after two minutes. Check Wi-Fi, local network access and camera permission. Check completed copies before trying a new code." : {
+      "comment" : "Help answer about transfer interruptions and previously completed copies.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lass beide Apps geöffnet. Beim Koppeln und Kopieren in der Nähe pausiert der normale Sperrtimer. Der Code läuft nach zwei Minuten ab. Prüfe WLAN, Zugriff auf das lokale Netzwerk und die Kameraberechtigung. Prüfe vor einem neuen Versuch die bereits übertragenen Kopien."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep both apps open. Nearby pairing and copying pause the usual idle timer. A code expires after two minutes. Check Wi-Fi, local network access and camera permission. Check completed copies before trying a new code."
+          }
+        }
+      }
+    },
+    "Keep your password somewhere safe. Make an encrypted backup and store its recovery key separately." : {
+      "comment" : "How to prepare a separate copy.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bewahre dein Passwort sicher auf. Erstelle ein verschlüsseltes Backup und bewahre den Wiederherstellungsschlüssel getrennt davon auf."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep your password somewhere safe. Make an encrypted backup and store its recovery key separately."
+          }
+        }
+      }
+    },
+    "Largest First" : {
+      "comment" : "Sort encrypted vault items by decreasing file size",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Größte zuerst"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Largest First"
+          }
+        }
+      }
+    },
+    "Learn More" : {
+      "comment" : "Opens local details about protection and recovery limits.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mehr erfahren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Learn More"
+          }
+        }
+      }
+    },
+    "Leaving the app locks the vault immediately. In Settings → Auto-Lock, choose how long the vault waits, set a photo timer or keep it unlocked while videos play. The default is one minute, including during playback. Recording video counts as activity unless the discard prompt is open. Nearby pairing and copying allow five minutes without input or progress. Screen recording and mirroring block access." : {
+      "comment" : "Help answer explaining inactivity and screen capture restrictions.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wenn du die App verlässt, sperrt sich der Tresor sofort. Unter „Einstellungen → Automatische Sperre“ kannst du die Wartezeit für den Tresor und Fotos ändern und den Tresor bei der Videowiedergabe entsperrt lassen. Standardmäßig gilt eine Minute, auch während der Wiedergabe. Videoaufnahmen zählen als Aktivität, außer wenn die Rückfrage zum Verwerfen geöffnet ist. Beim Koppeln und Kopieren in der Nähe sind fünf Minuten ohne Eingabe oder Fortschritt möglich. Bildschirmaufnahme und Spiegelung blockieren den Zugriff."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leaving the app locks the vault immediately. In Settings → Auto-Lock, choose how long the vault waits, set a photo timer or keep it unlocked while videos play. The default is one minute, including during playback. Recording video counts as activity unless the discard prompt is open. Nearby pairing and copying allow five minutes without input or progress. Screen recording and mirroring block access."
+          }
+        }
+      }
+    },
+    "Leaving the app locks the vault. In Settings → Auto-Lock, you can adjust the idle timer for the vault, photos and videos. You verify your identity again to open each item." : {
+      "comment" : "Explains inactivity and per-item verification.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Der Tresor sperrt sich, wenn du die App verlässt. Unter „Einstellungen → Automatische Sperre“ kannst du das Verhalten für den Tresor, Fotos und Videos anpassen. Beim Öffnen jedes Objekts bestätigst du deine Identität erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leaving the app locks the vault. In Settings → Auto-Lock, you can adjust the idle timer for the vault, photos and videos. You verify your identity again to open each item."
+          }
+        }
+      }
+    },
+    "Library (%lld)" : {
+      "comment" : "Section header with vault item count",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mediathek (%lld)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Library (%lld)"
+          }
+        }
+      }
+    },
+    "Lock After" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sperren nach"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lock After"
+          }
+        }
+      }
+    },
+    "Lock Vault" : {
+      "comment" : "Toolbar action to end the current session",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tresor sperren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lock Vault"
+          }
+        }
+      }
+    },
+    "Media type" : {
+      "comment" : "VoiceOver label for the library filter by media type.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Medientyp"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Media type"
+          }
+        }
+      }
+    },
+    "Met" : {
+      "comment" : "VoiceOver for a satisfied password rule",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Erfüllt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Met"
+          }
+        }
+      }
+    },
+    "My Vault" : {
+      "comment" : "Title of the vault library",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mein Tresor"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "My Vault"
+          }
+        }
+      }
+    },
+    "Nearby transfers and backups" : {
+      "comment" : "Privacy policy heading for optional transfers and backups.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Übertragungen in der Nähe und Backups"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nearby transfers and backups"
+          }
+        }
+      }
+    },
+    "Nearby transfers use your local network and a camera to scan a temporary QR code. Other devices on the network may notice the service, timing and traffic volume." : {
+      "comment" : "Privacy policy covering network visibility and camera use.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bei Übertragungen in der Nähe nutzt die App dein lokales Netzwerk und eine Kamera zum Scannen eines temporären QR-Codes. Andere Geräte im Netzwerk können den Dienst, den Zeitpunkt und das Datenvolumen erkennen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nearby transfers use your local network and a camera to scan a temporary QR code. Other devices on the network may notice the service, timing and traffic volume."
+          }
+        }
+      }
+    },
+    "Never send passwords, recovery keys, pairing codes, backup files, private media or screenshots. Opening Mail locks the vault." : {
+      "comment" : "Support guidance about sensitive information and leaving the app.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sende niemals Passwörter, Wiederherstellungsschlüssel, Kopplungscodes, Backup-Dateien, private Medien oder Bildschirmfotos. Beim Öffnen von Mail wird der Tresor gesperrt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Never send passwords, recovery keys, pairing codes, backup files, private media or screenshots. Opening Mail locks the vault."
+          }
+        }
+      }
+    },
+    "New password" : {
+      "comment" : "Label for the password used to create the vault.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Neues Passwort"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New password"
+          }
+        }
+      }
+    },
+    "Newest First" : {
+      "comment" : "Sort vault items from most to least recently added",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Neueste zuerst"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Newest First"
+          }
+        }
+      }
+    },
+    "No password recovery" : {
+      "comment" : "Mandatory warning before vault creation.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kein Zurücksetzen des Passworts"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No password recovery"
+          }
+        }
+      }
+    },
+    "No photos" : {
+      "comment" : "Empty photos filter in the vault",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Keine Fotos"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No photos"
+          }
+        }
+      }
+    },
+    "No videos" : {
+      "comment" : "Empty videos filter in the vault",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Keine Videos"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No videos"
+          }
+        }
+      }
+    },
+    "Not copied" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nicht kopiert"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not copied"
+          }
+        }
+      }
+    },
+    "Not met" : {
+      "comment" : "VoiceOver for an unmet password rule",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nicht erfüllt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not met"
+          }
+        }
+      }
+    },
+    "Numbers Match" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zahlen stimmen überein"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numbers Match"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "comment" : "Dismiss an error alert",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "OK"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "Oldest First" : {
+      "comment" : "Sort vault items from least to most recently added",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Älteste zuerst"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oldest First"
+          }
+        }
+      }
+    },
+    "On this device" : {
+      "comment" : "Privacy policy heading for on-device processing.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Auf diesem Gerät"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On this device"
+          }
+        }
+      }
+    },
+    "One-time pairing code" : {
+      "comment" : "VoiceOver label, never announce the pairing secret.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Einmaliger Kopplungscode"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "One-time pairing code"
+          }
+        }
+      }
+    },
+    "Open My Vault" : {
+      "comment" : "Continue to the library in the newly authenticated session.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Meinen Tresor öffnen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open My Vault"
+          }
+        }
+      }
+    },
+    "Open a backup with its recovery key." : {
+      "comment" : "Describe restore.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Öffne ein Backup mit dem Wiederherstellungsschlüssel."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open a backup with its recovery key."
+          }
+        }
+      }
+    },
+    "Opening item…" : {
+      "comment" : "Progress while verifying identity and decrypting media",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Objekt wird geöffnet …"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opening item…"
+          }
+        }
+      }
+    },
+    "Originals and completed copies stay in place. Unfinished work will be discarded." : {
+      "comment" : "Transfer cancellation warning.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Originale und fertige Kopien bleiben erhalten. Unvollständige Kopien werden verworfen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Originals and completed copies stay in place. Unfinished work will be discarded."
+          }
+        }
+      }
+    },
+    "Originals stay in Photos. Vault backups are manual." : {
+      "comment" : "Library footer describing originals and explicit backup.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Originale bleiben in „Fotos“. Backups des Tresors erstellst du selbst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Originals stay in Photos. Vault backups are manual."
+          }
+        }
+      }
+    },
+    "Pair with a device you control." : {
+      "comment" : "Explain nearby receiving.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Verbinde dich mit einem deiner Geräte."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pair with a device you control."
+          }
+        }
+      }
+    },
+    "Paired devices exchange item identifiers, types, dates, sizes and approved media over an encrypted connection. Pomper.Dev e.U. doesn’t relay this data. The recipient controls the copies." : {
+      "comment" : "Privacy policy covering the direct connection and the recipient.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gekoppelte Geräte übertragen Kennungen, Dateitypen, Datumsangaben, Größen und freigegebene Medien über eine verschlüsselte Verbindung direkt miteinander. Pomper.Dev e.U. leitet diese Daten nicht weiter. Wer die Kopien erhält, hat die Kontrolle darüber."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paired devices exchange item identifiers, types, dates, sizes and approved media over an encrypted connection. Pomper.Dev e.U. doesn’t relay this data. The recipient controls the copies."
+          }
+        }
+      }
+    },
+    "Passwords match" : {
+      "comment" : "Password checklist, confirmation matches the new password",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Passwörter stimmen überein"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passwords match"
+          }
+        }
+      }
+    },
+    "Paste the key you saved to resume your backup. You’ll confirm your vault password again before exporting." : {
+      "comment" : "After the user switches to a password manager.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Füge zum Fortsetzen den gesicherten Schlüssel ein. Vor dem Export bestätigst du dein Tresorpasswort erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste the key you saved to resume your backup. You’ll confirm your vault password again before exporting."
+          }
+        }
+      }
+    },
+    "Permanently delete the %@ item added %@ from this vault? Originals, backups and other copies will remain." : {
+      "comment" : "Confirmation for a single deletion. File size and date including seconds.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Das am %2$@ hinzugefügte Objekt (%1$@) endgültig aus diesem Tresor löschen? Originale, Backups und andere Kopien bleiben erhalten."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permanently delete the %1$@ item added %2$@ from this vault? Originals, backups and other copies will remain."
+          }
+        }
+      }
+    },
+    "Permanently erase everything?" : {
+      "comment" : "Title of second reset warning",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alles endgültig löschen?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permanently erase everything?"
+          }
+        }
+      }
+    },
+    "Petal Vault" : {
+      "comment" : "Product name on the first welcome page. Do not translate.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Petal Vault"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Petal Vault"
+          }
+        }
+      }
+    },
+    "Petal Vault encrypts each photo and video on this device. You choose which items to copy to another device or save in an encrypted backup." : {
+      "comment" : "Simple explanation of encryption and local storage.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Petal Vault verschlüsselt jedes Foto und Video auf diesem Gerät. Du wählst aus, welche Dateien du auf ein anderes Gerät kopierst oder in einem verschlüsselten Backup sicherst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Petal Vault encrypts each photo and video on this device. You choose which items to copy to another device or save in an encrypted backup."
+          }
+        }
+      }
+    },
+    "Petal Vault uses a post-quantum standard to help protect vault keys on this device. Transfers and backups use separate encryption. No method can guarantee protection against every future threat." : {
+      "comment" : "Scope and limits of post-quantum key protection.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Petal Vault schützt die Tresorschlüssel auf diesem Gerät mit einem Post-Quanten-Verfahren. Übertragungen und Backups werden separat verschlüsselt. Kein Verfahren schützt garantiert vor allen künftigen Bedrohungen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Petal Vault uses a post-quantum standard to help protect vault keys on this device. Transfers and backups use separate encryption. No method can guarantee protection against every future threat."
+          }
+        }
+      }
+    },
+    "Petal Vault works without an account. Pomper.Dev e.U. doesn’t collect your media, passwords, recovery keys, backups, analytics or advertising identifiers through the app. There are no ads or tracking SDKs." : {
+      "comment" : "Privacy policy describing the developer and data collection.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Petal Vault funktioniert ohne Konto. Pomper.Dev e.U. erhebt über die App keine Medien, Passwörter, Wiederherstellungsschlüssel, Backups, Analysedaten oder Werbe-IDs. Die App enthält weder Werbung noch Tracking-SDKs."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Petal Vault works without an account. Pomper.Dev e.U. doesn’t collect your media, passwords, recovery keys, backups, analytics or advertising identifiers through the app. There are no ads or tracking SDKs."
+          }
+        }
+      }
+    },
+    "Photo" : {
+      "comment" : "Vault row for an encrypted image",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Foto"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photo"
+          }
+        }
+      }
+    },
+    "Photos" : {
+      "comment" : "Library filter showing still images",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fotos"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos"
+          }
+        }
+      }
+    },
+    "Photos and camera" : {
+      "comment" : "Privacy policy heading for Photos picker and camera access.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fotos und Kamera"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos and camera"
+          }
+        }
+      }
+    },
+    "Photos couldn’t provide the selected item. Open it in Photos, then select it again." : {
+      "comment" : "The picker did not supply readable media.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "„Fotos“ konnte das ausgewählte Objekt nicht bereitstellen. Öffne es in „Fotos“ und wähle es dann erneut aus."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos couldn’t provide the selected item. Open it in Photos, then select it again."
+          }
+        }
+      }
+    },
+    "Point the camera at the other device’s QR code." : {
+      "comment" : "QR camera instructions.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Richte die Kamera auf den QR-Code des anderen Geräts."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Point the camera at the other device’s QR code."
+          }
+        }
+      }
+    },
+    "Post-quantum protection" : {
+      "comment" : "Heading for the additional protection of encryption keys.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Post-Quanten-Schutz"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Post-quantum protection"
+          }
+        }
+      }
+    },
+    "Preparing…" : {
+      "comment" : "Waiting for permission or protected file access.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vorbereitung…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preparing…"
+          }
+        }
+      }
+    },
+    "Privacy Policy" : {
+      "comment" : "Help link and screen title for the privacy policy.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Datenschutzerklärung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy Policy"
+          }
+        }
+      }
+    },
+    "Private item" : {
+      "comment" : "Vault row with unreadable metadata",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Privates Objekt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Private item"
+          }
+        }
+      }
+    },
+    "Private photo" : {
+      "comment" : "VoiceOver label in encrypted image viewer",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Privates Foto"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Private photo"
+          }
+        }
+      }
+    },
+    "Ready to save" : {
+      "comment" : "Awaiting export destination.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bereit zum Sichern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ready to save"
+          }
+        }
+      }
+    },
+    "Receive Nearby" : {
+      "comment" : "Choose the destination of a nearby copy.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "In der Nähe empfangen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Receive Nearby"
+          }
+        }
+      }
+    },
+    "Record video" : {
+      "comment" : "Start recording a video with sound",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Video aufnehmen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Record video"
+          }
+        }
+      }
+    },
+    "Recording video counts as activity. Nearby pairing and copying allow five minutes without input or progress." : {
+      "comment" : "Other foreground operations with distinct timing.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eine Videoaufnahme zählt als Aktivität. Beim Koppeln und Kopieren in der Nähe sind fünf Minuten ohne Eingabe oder Fortschritt möglich."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recording video counts as activity. Nearby pairing and copying allow five minutes without input or progress."
+          }
+        }
+      }
+    },
+    "Recovery key" : {
+      "comment" : "Private file key field.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wiederherstellungsschlüssel"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recovery key"
+          }
+        }
+      }
+    },
+    "Restart Auto-Lock Timer" : {
+      "comment" : "Explicitly renew the normal user inactivity timeout.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sperrtimer neu starten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restart Auto-Lock Timer"
+          }
+        }
+      }
+    },
+    "Restore Backup" : {
+      "comment" : "Add items from an encrypted backup.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Backup wiederherstellen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore Backup"
+          }
+        }
+      }
+    },
+    "Restore Default Timers" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Standardzeiten wiederherstellen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore Default Timers"
+          }
+        }
+      }
+    },
+    "Restoring items…" : {
+      "comment" : "Importing verified media.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Objekte werden wiederhergestellt…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restoring items…"
+          }
+        }
+      }
+    },
+    "Retention and deletion" : {
+      "comment" : "Privacy policy heading for how long local data is kept.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aufbewahrung und Löschung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retention and deletion"
+          }
+        }
+      }
+    },
+    "Review your transfer" : {
+      "comment" : "Confirm counts and direction.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prüfe die Übertragung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review your transfer"
+          }
+        }
+      }
+    },
+    "Same as Vault" : {
+      "comment" : "Follow the main auto-lock setting.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wie im Tresor"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Same as Vault"
+          }
+        }
+      }
+    },
+    "Save Encrypted File" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Verschlüsselte Datei sichern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save Encrypted File"
+          }
+        }
+      }
+    },
+    "Save an encrypted file with a separate key." : {
+      "comment" : "Describe manual backup.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sichere eine verschlüsselte Datei mit eigenem Schlüssel."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save an encrypted file with a separate key."
+          }
+        }
+      }
+    },
+    "Save it in a password manager or write it down. Anyone with the key and file can open the backup. A lost key can’t be replaced." : {
+      "comment" : "Warn before exporting a portable backup.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Speichere ihn in einem Passwortmanager oder schreibe ihn auf. Wer Schlüssel und Datei hat, kann das Backup öffnen. Ein verlorener Schlüssel lässt sich nicht ersetzen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save it in a password manager or write it down. Anyone with the key and file can open the backup. A lost key can’t be replaced."
+          }
+        }
+      }
+    },
+    "Save your recovery key" : {
+      "comment" : "Backup key transcription.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notiere deinen Wiederherstellungsschlüssel"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save your recovery key"
+          }
+        }
+      }
+    },
+    "Saved %lld of %lld items. Your originals are still in Photos. Check the copies in your vault before trying again." : {
+      "comment" : "Incomplete import. First number is the saved count, second is the selected count.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Du hast %1$lld von %2$lld Objekten gesichert. Die Originale sind weiterhin in „Fotos“. Prüfe vor einem neuen Versuch die Kopien im Tresor."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved %1$lld of %2$lld items. Your originals are still in Photos. Check the copies in your vault before trying again."
+          }
+        }
+      }
+    },
+    "Scan Their Code" : {
+      "comment" : "Open QR camera.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Anderen Code scannen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scan Their Code"
+          }
+        }
+      }
+    },
+    "Scan only a code shown directly in Petal Vault on your other device." : {
+      "comment" : "QR origin warning.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Scanne nur einen Code, den Petal Vault direkt auf deinem anderen Gerät anzeigt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scan only a code shown directly in Petal Vault on your other device."
+          }
+        }
+      }
+    },
+    "Scan the other screen" : {
+      "comment" : "Pairing camera title.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Scanne den anderen Bildschirm"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scan the other screen"
+          }
+        }
+      }
+    },
+    "Scan this code" : {
+      "comment" : "QR host title.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Scanne diesen Code"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scan this code"
+          }
+        }
+      }
+    },
+    "Screen capture active" : {
+      "comment" : "Access blocked while screen recording or mirroring is active",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bildschirmaufnahme aktiv"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screen capture active"
+          }
+        }
+      }
+    },
+    "Select All" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alle auswählen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select All"
+          }
+        }
+      }
+    },
+    "Select a backup" : {
+      "comment" : "Restore entry.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle ein Backup aus"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select a backup"
+          }
+        }
+      }
+    },
+    "Selected: %lld" : {
+      "comment" : "Selected file count.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ausgewählt: %lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selected: %lld"
+          }
+        }
+      }
+    },
+    "Send Nearby" : {
+      "comment" : "Choose the source of a nearby copy.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "In der Nähe senden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send Nearby"
+          }
+        }
+      }
+    },
+    "Set up Face ID or Touch ID in Settings before creating a vault." : {
+      "comment" : "Missing biometric enrollment",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Richte in den Einstellungen Face ID oder Touch ID ein, bevor du einen Tresor erstellst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set up Face ID or Touch ID in Settings before creating a vault."
+          }
+        }
+      }
+    },
+    "Set up Touch ID in System Settings before creating a vault." : {
+      "comment" : "Mac authentication failure or unavailable hardware.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Richte Touch ID in den Systemeinstellungen ein, bevor du einen Tresor erstellst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set up Touch ID in System Settings before creating a vault."
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "comment" : "Library toolbar action and settings title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Einstellungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        }
+      }
+    },
+    "Setup didn’t finish. Enter your password again to continue." : {
+      "comment" : "Explain why the setup form was cleared after inactivity or cancelled verification.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die Einrichtung wurde unterbrochen. Gib dein Passwort erneut ein, um fortzufahren."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setup didn’t finish. Enter your password again to continue."
+          }
+        }
+      }
+    },
+    "Show All Items" : {
+      "comment" : "Action to clear the media filter when it has no results.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alle Objekte anzeigen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show All Items"
+          }
+        }
+      }
+    },
+    "Show My Code" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Meinen Code anzeigen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show My Code"
+          }
+        }
+      }
+    },
+    "Show password" : {
+      "comment" : "Temporarily reveal the password for visual verification.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Passwort anzeigen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show password"
+          }
+        }
+      }
+    },
+    "Skip" : {
+      "comment" : "Skip the introduction and read the recovery warning.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Überspringen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip"
+          }
+        }
+      }
+    },
+    "Skipped items matched existing IDs. Open the existing copies to check them." : {
+      "comment" : "No payload validation for duplicate IDs.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Objekte mit bereits vorhandener Kennung wurden übersprungen. Öffne die vorhandenen Kopien, um sie zu prüfen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skipped items matched existing IDs. Open the existing copies to check them."
+          }
+        }
+      }
+    },
+    "Someone could save a copy of encrypted data today and try to read it years from now. Future quantum computers could break some common ways of protecting keys." : {
+      "comment" : "Plain-language motivation for post-quantum protection.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jemand könnte heute verschlüsselte Daten kopieren und erst Jahre später versuchen, sie zu lesen. Künftige Quantencomputer könnten einige gängige Verfahren zum Schutz von Schlüsseln überwinden."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Someone could save a copy of encrypted data today and try to read it years from now. Future quantum computers could break some common ways of protecting keys."
+          }
+        }
+      }
+    },
+    "Sort by" : {
+      "comment" : "Vault library sort menu",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sortieren nach"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sort by"
+          }
+        }
+      }
+    },
+    "Stop" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Stoppen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop"
+          }
+        }
+      }
+    },
+    "Stop and save video" : {
+      "comment" : "Finish recording and save the video in the vault",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Video stoppen und sichern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop and save video"
+          }
+        }
+      }
+    },
+    "Stop recording or mirroring to use your vault." : {
+      "comment" : "Explanation on screen capture block screen",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Beende die Bildschirmaufnahme oder Bildschirmsynchronisierung, um deinen Tresor zu nutzen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop recording or mirroring to use your vault."
+          }
+        }
+      }
+    },
+    "Stop this transfer?" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Übertragung stoppen?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop this transfer?"
+          }
+        }
+      }
+    },
+    "Swipe left on an item or touch and hold it, then choose Delete. This permanently deletes the local vault copy. Originals in Photos, backups and copies on other devices remain." : {
+      "comment" : "Help instructions for permanently deleting one vault item.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Streiche auf einer Datei nach links oder halte sie gedrückt und wähle „Löschen“. Dadurch wird die lokale Tresorkopie endgültig gelöscht. Originale in „Fotos“, Backups und Kopien auf anderen Geräten bleiben erhalten."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Swipe left on an item or touch and hold it, then choose Delete. This permanently deletes the local vault copy. Originals in Photos, backups and copies on other devices remain."
+          }
+        }
+      }
+    },
+    "Switch camera" : {
+      "comment" : "Switch between the front and back cameras",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kamera wechseln"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch camera"
+          }
+        }
+      }
+    },
+    "Take photo" : {
+      "comment" : "Capture a photo and save it in the vault",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Foto aufnehmen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Take photo"
+          }
+        }
+      }
+    },
+    "The camera is unavailable. Check camera access in Settings and try again." : {
+      "comment" : "Camera setup or still photo failed",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die Kamera ist nicht verfügbar. Prüfe den Kamerazugriff in den Einstellungen und versuche es erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera is unavailable. Check camera access in Settings and try again."
+          }
+        }
+      }
+    },
+    "The camera is unavailable. Check camera access in System Settings and try again." : {
+      "comment" : "Mac capture permission error.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die Kamera ist nicht verfügbar. Überprüfe den Kamerazugriff in den Systemeinstellungen und versuche es erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera is unavailable. Check camera access in System Settings and try again."
+          }
+        }
+      }
+    },
+    "The camera saves photos and videos directly to your vault without adding them to Photos." : {
+      "comment" : "Explains where in-app captures are stored.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die Kamera speichert Fotos und Videos direkt im Tresor, ohne sie zu „Fotos“ hinzuzufügen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera saves photos and videos directly to your vault without adding them to Photos."
+          }
+        }
+      }
+    },
+    "The five minutes to resume have passed. Create a new backup with a new key." : {
+      "comment" : "Expired backup handoff.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die fünf Minuten zum Fortsetzen sind abgelaufen. Erstelle ein neues Backup mit einem neuen Schlüssel."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The five minutes to resume have passed. Create a new backup with a new key."
+          }
+        }
+      }
+    },
+    "The keys for this device’s vault have an extra layer of protection designed to resist quantum computers." : {
+      "comment" : "Plain-language scope of post-quantum key protection.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ein zusätzlicher Schutz soll die Tresorschlüssel auf diesem Gerät gegen Angriffe mit Quantencomputern absichern."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The keys for this device’s vault have an extra layer of protection designed to resist quantum computers."
+          }
+        }
+      }
+    },
+    "The operation was cancelled. Your original items are unchanged." : {
+      "comment" : "Stopped a transfer.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vorgang abgebrochen. Deine Originale bleiben unverändert."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The operation was cancelled. Your original items are unchanged."
+          }
+        }
+      }
+    },
+    "The other device will keep a separate copy. Verify each new item with biometrics. Your originals stay here." : {
+      "comment" : "Confirm nearby sharing and retention.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Auf dem anderen Gerät bleibt eine separate Kopie. Bestätige jedes neue Objekt per Biometrie. Deine Originale bleiben hier."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The other device will keep a separate copy. Verify each new item with biometrics. Your originals stay here."
+          }
+        }
+      }
+    },
+    "The system picker shares only the items you choose. Originals and any synced copies remain outside the vault. The camera saves directly to the vault and uses the microphone for video sound." : {
+      "comment" : "Privacy policy describing the picker, camera and microphone.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die App erhält nur die Objekte, die du in der Systemauswahl auswählst. Originale und synchronisierte Kopien bleiben außerhalb des Tresors. Die Kamera sichert Aufnahmen direkt im Tresor und nutzt das Mikrofon für den Videoton."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The system picker shares only the items you choose. Originals and any synced copies remain outside the vault. The camera saves directly to the vault and uses the microphone for video sound."
+          }
+        }
+      }
+    },
+    "There’s no automatic backup or password recovery. Losing this device, forgetting your password or changing your enrolled biometrics can permanently lock you out. Keep separate originals of irreplaceable items." : {
+      "comment" : "Warns about permanent loss of access and irreplaceable media.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Es gibt keine automatischen Backups und keine Passwortwiederherstellung. Wenn du dieses Gerät verlierst, dein Passwort vergisst oder deine biometrischen Einstellungen änderst, kannst du den Zugriff dauerhaft verlieren. Bewahre wichtige Originale separat auf."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "There’s no automatic backup or password recovery. Losing this device, forgetting your password or changing your enrolled biometrics can permanently lock you out. Keep separate originals of irreplaceable items."
+          }
+        }
+      }
+    },
+    "They Don’t Match" : {
+      "comment" : "Decline the pairing.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zahlen stimmen nicht überein"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "They Don’t Match"
+          }
+        }
+      }
+    },
+    "This build can’t access its Keychain. Install a corrected build. Don’t erase your vault." : {
+      "comment" : "Signing problem, not a password or biometric error.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Diese App-Version hat keinen Zugriff auf ihren Schlüsselbund. Installiere eine korrigierte Version. Lösche deinen Tresor nicht."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This build can’t access its Keychain. Install a corrected build. Don’t erase your vault."
+          }
+        }
+      }
+    },
+    "This device shows signs of a jailbreak. Access to your vault is blocked." : {
+      "comment" : "Explanation on device integrity block screen",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dieses Gerät weist Anzeichen eines Jailbreaks auf. Der Zugriff auf deinen Tresor ist gesperrt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This device shows signs of a jailbreak. Access to your vault is blocked."
+          }
+        }
+      }
+    },
+    "This device stores encrypted vault files and excludes them from automatic device backups. Keychain stores protected key material and failed sign-in counts. Your device verifies biometrics without sharing biometric data with the app." : {
+      "comment" : "Privacy policy describing local files, security records and biometrics.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die verschlüsselten Tresordateien bleiben von automatischen Gerätebackups ausgeschlossen. Der Schlüsselbund speichert geschützte Schlüsseldaten und die Anzahl fehlgeschlagener Anmeldeversuche. Dein Gerät prüft deine Identität, ohne biometrische Daten an die App weiterzugeben."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This device stores encrypted vault files and excludes them from automatic device backups. Keychain stores protected key material and failed sign-in counts. Your device verifies biometrics without sharing biometric data with the app."
+          }
+        }
+      }
+    },
+    "This image can’t be displayed." : {
+      "comment" : "Invalid photo data in viewer",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dieses Bild kann nicht angezeigt werden."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This image can’t be displayed."
+          }
+        }
+      }
+    },
+    "This item is damaged or in a format this device can’t display." : {
+      "comment" : "Media validation failed",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Das Objekt ist beschädigt oder hat ein Format, das dieses Gerät nicht anzeigen kann."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This item is damaged or in a format this device can’t display."
+          }
+        }
+      }
+    },
+    "This key doesn’t match. Check the saved key and try again." : {
+      "comment" : "Incorrect key transcription.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dieser Schlüssel stimmt nicht überein. Prüfe den gesicherten Schlüssel und versuche es erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This key doesn’t match. Check the saved key and try again."
+          }
+        }
+      }
+    },
+    "This recording hasn’t been saved. The camera will keep recording until you choose." : {
+      "comment" : "Recording continues while the discard confirmation is visible.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die Aufnahme wurde noch nicht gesichert. Die Kamera nimmt weiter auf, bis du dich entscheidest."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This recording hasn’t been saved. The camera will keep recording until you choose."
+          }
+        }
+      }
+    },
+    "This screen stays awake. Leaving Petal Vault stops the transfer." : {
+      "comment" : "Nearby copying suppresses the one-minute idle lock.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dieser Bildschirm bleibt aktiv. Wenn du Petal Vault verlässt, endet die Übertragung."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This screen stays awake. Leaving Petal Vault stops the transfer."
+          }
+        }
+      }
+    },
+    "This timer starts when a photo opens. Zooming or moving the photo restarts it." : {
+      "comment" : "Photo viewer idle behavior.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Der Timer startet, wenn du ein Foto öffnest. Beim Zoomen oder Verschieben startet er neu."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This timer starts when a photo opens. Zooming or moving the photo restarts it."
+          }
+        }
+      }
+    },
+    "This vault requires a device with a Secure Enclave." : {
+      "comment" : "Hardware unavailable during setup",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Für diesen Tresor brauchst du ein Gerät mit Secure Enclave."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This vault requires a device with a Secure Enclave."
+          }
+        }
+      }
+    },
+    "This video can’t be played. It may be damaged or in an unsupported format." : {
+      "comment" : "Playback error for an unreadable video",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dieses Video kann nicht wiedergegeben werden. Es ist möglicherweise beschädigt oder hat ein nicht unterstütztes Format."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This video can’t be played. It may be damaged or in an unsupported format."
+          }
+        }
+      }
+    },
+    "Too many attempts. Try again in %lld s." : {
+      "comment" : "Sign-in delay, seconds remaining",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zu viele Versuche. Versuche es in %lld s erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too many attempts. Try again in %lld s."
+          }
+        }
+      }
+    },
+    "Total" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gesamt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Total"
+          }
+        }
+      }
+    },
+    "Touch ID is unavailable. Check your Mac and its keyboard in System Settings." : {
+      "comment" : "Mac authentication failure or unavailable hardware.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Touch ID ist nicht verfügbar. Überprüfe deinen Mac und die Tastatur in den Systemeinstellungen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Touch ID is unavailable. Check your Mac and its keyboard in System Settings."
+          }
+        }
+      }
+    },
+    "Transfer & Backup" : {
+      "comment" : "Open nearby copying and encrypted backups from the library.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Übertragung & Backup"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transfer & Backup"
+          }
+        }
+      }
+    },
+    "Transfer complete" : {
+      "comment" : "Transfer receipt is available.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Übertragung abgeschlossen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transfer complete"
+          }
+        }
+      }
+    },
+    "Transfer stopped" : {
+      "comment" : "Failure or cancellation status.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Übertragung gestoppt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transfer stopped"
+          }
+        }
+      }
+    },
+    "Try Again" : {
+      "comment" : "Retry the operation that failed",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Erneut versuchen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try Again"
+          }
+        }
+      }
+    },
+    "Two checks to unlock" : {
+      "comment" : "Guide heading for the two required unlock factors.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zwei Schritte zum Entsperren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Two checks to unlock"
+          }
+        }
+      }
+    },
+    "Unconfirmed" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Unbestätigt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unconfirmed"
+          }
+        }
+      }
+    },
+    "Unlock Vault" : {
+      "comment" : "Button to unlock the vault with password and biometrics.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tresor entsperren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock Vault"
+          }
+        }
+      }
+    },
+    "Unlock with your password and Face ID or Touch ID. Your vault locks when you leave." : {
+      "comment" : "Guide description of mandatory password and biometric checks.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nutze dein Passwort und Face ID oder Touch ID. Beim Verlassen der App sperrt sich der Tresor."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock with your password and Face ID or Touch ID. Your vault locks when you leave."
+          }
+        }
+      }
+    },
+    "Unlock with your password and Touch ID. Your vault locks when you leave." : {
+      "comment" : "Mac guide description of required password and Touch ID.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Entsperre den Tresor mit Passwort und Touch ID. Beim Verlassen der App wird er gesperrt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock with your password and Touch ID. Your vault locks when you leave."
+          }
+        }
+      }
+    },
+    "Unlock your Mac with your login password to re-enable Touch ID." : {
+      "comment" : "Mac authentication failure or unavailable hardware.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Entsperre deinen Mac mit deinem Anmeldepasswort, um Touch ID wieder zu aktivieren."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock your Mac with your login password to re-enable Touch ID."
+          }
+        }
+      }
+    },
+    "Unlock your device with its passcode to re-enable biometrics." : {
+      "comment" : "System biometric lockout",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Entsperre dein Gerät mit dem Gerätecode, um die biometrische Anmeldung wieder zu aktivieren."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock your device with its passcode to re-enable biometrics."
+          }
+        }
+      }
+    },
+    "Unlock your vault" : {
+      "comment" : "Biometric prompt after entering password",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tresor entsperren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock your vault"
+          }
+        }
+      }
+    },
+    "Unreadable items can’t be selected. Check your copies before erasing this vault." : {
+      "comment" : "Unreadable sources.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nicht lesbare Objekte lassen sich nicht auswählen. Prüfe deine Kopien, bevor du diesen Tresor löschst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unreadable items can’t be selected. Check your copies before erasing this vault."
+          }
+        }
+      }
+    },
+    "Uppercase and lowercase letters" : {
+      "comment" : "Password checklist, mixed case requirement",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Groß- und Kleinbuchstaben"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uppercase and lowercase letters"
+          }
+        }
+      }
+    },
+    "Use Camera" : {
+      "comment" : "Camera action, start taking a photo or video",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kamera verwenden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use Camera"
+          }
+        }
+      }
+    },
+    "Use Face ID" : {
+      "comment" : "Title before requiring Face ID for a new vault.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Face ID verwenden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use Face ID"
+          }
+        }
+      }
+    },
+    "Use Touch ID" : {
+      "comment" : "Title before requiring Touch ID for a new vault.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Touch ID verwenden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use Touch ID"
+          }
+        }
+      }
+    },
+    "Use a long, unique password. If you forget it, you can’t unlock this vault." : {
+      "comment" : "Explain permanent loss of access before accepting a new password.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wähle ein langes, einzigartiges Passwort. Wenn du es vergisst, kannst du diesen Tresor nicht mehr entsperren."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use a long, unique password. If you forget it, you can’t unlock this vault."
+          }
+        }
+      }
+    },
+    "Using your vault" : {
+      "comment" : "Help section heading above frequently asked questions.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Deinen Tresor verwenden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Using your vault"
+          }
+        }
+      }
+    },
+    "Vault" : {
+      "comment" : "General vault alert title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tresor"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vault"
+          }
+        }
+      }
+    },
+    "Vault keys are unavailable. Changing Face ID or Touch ID can permanently prevent access." : {
+      "comment" : "Missing credentials during unlock",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die Tresorschlüssel sind nicht verfügbar. Änderungen an Face ID oder Touch ID können den Zugriff dauerhaft verhindern."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vault keys are unavailable. Changing Face ID or Touch ID can permanently prevent access."
+          }
+        }
+      }
+    },
+    "Vault keys are unavailable. Changing enrolled fingerprints can permanently prevent access." : {
+      "comment" : "Mac authentication failure or unavailable hardware.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die Tresorschlüssel sind nicht verfügbar. Änderungen an gespeicherten Fingerabdrücken können den Zugriff dauerhaft verhindern."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vault keys are unavailable. Changing enrolled fingerprints can permanently prevent access."
+          }
+        }
+      }
+    },
+    "Vault locked" : {
+      "comment" : "Heading on the vault password screen.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tresor gesperrt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vault locked"
+          }
+        }
+      }
+    },
+    "Vault password" : {
+      "comment" : "Login field for the existing vault password.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tresorpasswort"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vault password"
+          }
+        }
+      }
+    },
+    "Vault protection" : {
+      "comment" : "Title of the Learn More sheet.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tresorschutz"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vault protection"
+          }
+        }
+      }
+    },
+    "Vault unavailable" : {
+      "comment" : "Heading for inaccessible credentials or blocked device",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tresor nicht verfügbar"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vault unavailable"
+          }
+        }
+      }
+    },
+    "Verified items will be added to this vault. Existing copies are skipped. The backup file stays unchanged." : {
+      "comment" : "Confirm restore implications.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Geprüfte Objekte werden diesem Tresor hinzugefügt. Vorhandene Kopien werden übersprungen. Die Backup-Datei bleibt unverändert."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verified items will be added to this vault. Existing copies are skipped. The backup file stays unchanged."
+          }
+        }
+      }
+    },
+    "Verifies your identity before opening." : {
+      "comment" : "VoiceOver hint for media row",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prüft vor dem Öffnen deine Identität."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifies your identity before opening."
+          }
+        }
+      }
+    },
+    "Verify each item with biometrics. Your file provider may sync the encrypted backup. Keep its key separate." : {
+      "comment" : "Confirm export implications.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bestätige jedes Objekt per Biometrie. Dein Dateianbieter kann das verschlüsselte Backup synchronisieren. Bewahre den Schlüssel getrennt davon auf."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verify each item with biometrics. Your file provider may sync the encrypted backup. Keep its key separate."
+          }
+        }
+      }
+    },
+    "Verify your identity" : {
+      "comment" : "Setup title when the biometric sensor type is unknown.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Identität bestätigen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verify your identity"
+          }
+        }
+      }
+    },
+    "Video" : {
+      "comment" : "Vault row for an encrypted movie",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Video"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Video"
+          }
+        }
+      }
+    },
+    "Videos" : {
+      "comment" : "Library filter showing videos",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Videos"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Videos"
+          }
+        }
+      }
+    },
+    "View this private item" : {
+      "comment" : "Biometric prompt before opening a photo or video",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Privates Objekt ansehen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View this private item"
+          }
+        }
+      }
+    },
+    "Viewing Photos" : {
+      "comment" : "Transfer and backup controls.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Beim Ansehen von Fotos"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viewing Photos"
+          }
+        }
+      }
+    },
+    "Waiting for your other device" : {
+      "comment" : "Waiting for explicit peer permission.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Warten auf dein anderes Gerät"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waiting for your other device"
+          }
+        }
+      }
+    },
+    "We don’t have your password or encryption keys. We can’t reset your password or unlock your vault." : {
+      "comment" : "Support cannot recover access.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wir haben weder dein Passwort noch deine Verschlüsselungsschlüssel. Wir können dein Passwort nicht zurücksetzen und deinen Tresor nicht entsperren."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "We don’t have your password or encryption keys. We can’t reset your password or unlock your vault."
+          }
+        }
+      }
+    },
+    "What encryption does" : {
+      "comment" : "Learn More heading about encrypted media.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Was Verschlüsselung bewirkt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What encryption does"
+          }
+        }
+      }
+    },
+    "What if I lose access?" : {
+      "comment" : "Help question about losing access to encrypted items.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Was passiert, wenn ich den Zugriff verliere?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What if I lose access?"
+          }
+        }
+      }
+    },
+    "What stays outside" : {
+      "comment" : "Learn More heading about originals and copies.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Was außerhalb des Tresors bleibt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What stays outside"
+          }
+        }
+      }
+    },
+    "When enabled, playing a video keeps the vault open, including in full screen. Paused, stalled and finished videos use the normal timer." : {
+      "comment" : "Playback exception requires actual foreground playback.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wenn diese Option aktiv ist, bleibt der Tresor beim Abspielen eines Videos auch im Vollbild entsperrt. Bei Pausen, Unterbrechungen und nach dem Ende gilt der normale Timer."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When enabled, playing a video keeps the vault open, including in full screen. Paused, stalled and finished videos use the normal timer."
+          }
+        }
+      }
+    },
+    "When it locks" : {
+      "comment" : "Learn More heading about the automatic lock.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wann sich der Tresor sperrt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When it locks"
+          }
+        }
+      }
+    },
+    "Where are my originals?" : {
+      "comment" : "Help question about originals after an import.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wo bleiben meine Originale?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Where are my originals?"
+          }
+        }
+      }
+    },
+    "Which formats can I import?" : {
+      "comment" : "Help question about supported media formats.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Welche Formate kann ich importieren?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Which formats can I import?"
+          }
+        }
+      }
+    },
+    "Who can open a backup?" : {
+      "comment" : "Learn More heading about access to portable backups.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wer kann ein Backup öffnen?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Who can open a backup?"
+          }
+        }
+      }
+    },
+    "Why did my transfer stop?" : {
+      "comment" : "Help question about interrupted nearby transfers.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Warum wurde die Übertragung unterbrochen?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Why did my transfer stop?"
+          }
+        }
+      }
+    },
+    "Why did my vault lock?" : {
+      "comment" : "Help question about automatic locking.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Warum wurde mein Tresor gesperrt?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Why did my vault lock?"
+          }
+        }
+      }
+    },
+    "Why post-quantum matters" : {
+      "comment" : "Learn More heading about the future of key protection.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Warum Post-Quanten-Schutz wichtig ist"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Why post-quantum matters"
+          }
+        }
+      }
+    },
+    "You can’t recover a forgotten password. Erasing removes all items and keys in this vault. Originals, backups and copies on other devices remain." : {
+      "comment" : "First warning before irreversible reset",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ein vergessenes Passwort lässt sich nicht wiederherstellen. Beim Löschen gehen alle Dateien und Schlüssel in diesem Tresor verloren. Originale, Backups und Kopien auf anderen Geräten bleiben erhalten."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can’t recover a forgotten password. Erasing removes all items and keys in this vault. Originals, backups and copies on other devices remain."
+          }
+        }
+      }
+    },
+    "Your file provider may see the name, size and dates of an encrypted backup and may sync it. Anyone with the file and recovery key can read the saved items without your original device, password or biometrics. Petal Vault doesn’t store the key. If you copy it, other apps on this device may retain it." : {
+      "comment" : "Privacy policy about file providers and recovery key custody.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dein Dateianbieter kann den Namen, die Größe und die Zeitangaben des verschlüsselten Backups sehen und es synchronisieren. Wer die Datei und den Wiederherstellungsschlüssel hat, kann die gesicherten Objekte ohne das ursprüngliche Gerät, Passwort oder biometrische Bestätigung lesen. Petal Vault speichert den Schlüssel nicht. Wenn du ihn kopierst, können andere Apps auf diesem Gerät ihn behalten."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your file provider may see the name, size and dates of an encrypted backup and may sync it. Anyone with the file and recovery key can read the saved items without your original device, password or biometrics. Petal Vault doesn’t store the key. If you copy it, other apps on this device may retain it."
+          }
+        }
+      }
+    },
+    "Your files or keys may be inaccessible. Unlock your device and try again before considering a reset." : {
+      "comment" : "Recovery guidance when keys or storage cannot be read",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Auf deine Dateien oder Schlüssel kann möglicherweise nicht zugegriffen werden. Entsperre dein Gerät und versuche es erneut, bevor du den Tresor zurücksetzt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your files or keys may be inaccessible. Unlock your device and try again before considering a reset."
+          }
+        }
+      }
+    },
+    "Your originals are unchanged. Check the copies before erasing anything." : {
+      "comment" : "Verify copies independently.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Deine Originale bleiben unverändert. Prüfe die Kopien, bevor du etwas löschst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your originals are unchanged. Check the copies before erasing anything."
+          }
+        }
+      }
+    },
+    "Your private library" : {
+      "comment" : "Title of the illustrated media import step.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Private Mediathek"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your private library"
+          }
+        }
+      }
+    },
+    "Your session ended. Unlock the vault again." : {
+      "comment" : "Expired media session",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Deine Sitzung ist abgelaufen. Entsperre den Tresor erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your session ended. Unlock the vault again."
+          }
+        }
+      }
+    },
+    "Your vault always locks when you leave the app. The longest idle time is five minutes." : {
+      "comment" : "The security limit cannot be turned off.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wenn du die App verlässt, sperrt sich der Tresor immer. Bei Inaktivität sperrt er sich spätestens nach fünf Minuten."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your vault always locks when you leave the app. The longest idle time is five minutes."
+          }
+        }
+      }
+    },
+    "Your vault is empty" : {
+      "comment" : "Headline before the first import",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dein Tresor ist leer"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your vault is empty"
+          }
+        }
+      }
+    },
+    "Your vault is ready" : {
+      "comment" : "Success heading after vault creation and authentication.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dein Tresor ist bereit"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your vault is ready"
+          }
+        }
+      }
+    },
+    "Your vault lives only on this device. Nothing is backed up automatically." : {
+      "comment" : "Vault copies stay local unless manually exported.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dein Tresor ist nur auf diesem Gerät gespeichert. Es gibt keine automatischen Backups."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your vault lives only on this device. Nothing is backed up automatically."
+          }
+        }
+      }
+    },
+    "Your vault requires both your password and enrolled biometrics. Losing this device, deleting the app, changing enrolled biometrics or removing device protection can permanently block access. Support can’t unlock the vault. You can restore a separate backup with its recovery key." : {
+      "comment" : "Help answer about password, biometric enrollment and loss of access.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Für deinen Tresor brauchst du dein Passwort und die eingerichtete Biometrie. Wenn du dieses Gerät verlierst, die App löschst, deine biometrischen Einstellungen änderst oder den Geräteschutz entfernst, kannst du den Zugriff dauerhaft verlieren. Der Support kann den Tresor nicht entsperren. Ein separates Backup kannst du mit dem zugehörigen Wiederherstellungsschlüssel wiederherstellen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your vault requires both your password and enrolled biometrics. Losing this device, deleting the app, changing enrolled biometrics or removing device protection can permanently block access. Support can’t unlock the vault. You can restore a separate backup with its recovery key."
+          }
+        }
+      }
+    },
+    "Your vault’s auto-lock timer also applies to backup and restore." : {
+      "comment" : "Transfer lock timing.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die automatische Sperre gilt auch beim Erstellen und Wiederherstellen eines Backups."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your vault’s auto-lock timer also applies to backup and restore."
+          }
+        }
+      }
+    },
+    "You’ll also confirm with biometrics." : {
+      "comment" : "Explain the second authorization step.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bestätige anschließend deine Identität per Biometrie."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You’ll also confirm with biometrics."
+          }
+        }
+      }
+    },
+    "You’ll need your password and a biometric check to unlock. You’ll verify again each time you open a photo or video." : {
+      "comment" : "Explain mandatory biometric checks before asking for access.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zum Entsperren brauchst du dein Passwort und eine biometrische Bestätigung. Bei jedem Öffnen eines Fotos oder Videos bestätigst du deine Identität erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You’ll need your password and a biometric check to unlock. You’ll verify again each time you open a photo or video."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

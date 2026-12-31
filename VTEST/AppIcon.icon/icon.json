@@ -1,0 +1,244 @@
+{
+  "color-space-for-untagged-svg-colors": "display-p3",
+  "features": [
+    "refractivity",
+    "specular-location"
+  ],
+  "fill": {
+    "automatic-gradient": "srgb:0.96078,0.96863,0.98824,1.00000"
+  },
+  "groups": [
+    {
+      "name": "Petals",
+      "layers": [
+        {
+          "image-name": "Coral.svg",
+          "name": "Coral",
+          "opacity": 1,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "srgb:1.00000,0.54118,0.00000,1.00000",
+                  "srgb:1.00000,0.15686,0.29412,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-gray:0.48,1.00000"
+              }
+            }
+          ]
+        },
+        {
+          "image-name": "Amber.svg",
+          "name": "Amber",
+          "opacity": 1,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "srgb:1.00000,0.81176,0.00000,1.00000",
+                  "srgb:1.00000,0.41176,0.00000,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-gray:0.72,1.00000"
+              }
+            }
+          ]
+        },
+        {
+          "image-name": "Lime.svg",
+          "name": "Lime",
+          "opacity": 1,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "srgb:0.79608,0.94902,0.00000,1.00000",
+                  "srgb:0.19608,0.78824,0.36471,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-gray:0.52,1.00000"
+              }
+            }
+          ]
+        },
+        {
+          "image-name": "Jade.svg",
+          "name": "Jade",
+          "opacity": 1,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "srgb:0.00000,0.89804,0.54510,1.00000",
+                  "srgb:0.00000,0.67059,0.61176,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-gray:0.33,1.00000"
+              }
+            }
+          ]
+        },
+        {
+          "image-name": "Lagoon.svg",
+          "name": "Lagoon",
+          "opacity": 1,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "srgb:0.00000,0.83922,0.89412,1.00000",
+                  "srgb:0.00000,0.50980,0.97647,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-gray:0.53,1.00000"
+              }
+            }
+          ]
+        },
+        {
+          "image-name": "Blue.svg",
+          "name": "Blue",
+          "opacity": 1,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "srgb:0.27843,0.51373,1.00000,1.00000",
+                  "srgb:0.20392,0.20000,0.92941,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-gray:0.32,1.00000"
+              }
+            }
+          ]
+        },
+        {
+          "image-name": "Iris.svg",
+          "name": "Iris",
+          "opacity": 1,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "srgb:0.68627,0.25098,1.00000,1.00000",
+                  "srgb:0.25490,0.30980,0.94118,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-gray:0.54,1.00000"
+              }
+            }
+          ]
+        },
+        {
+          "image-name": "Rose.svg",
+          "name": "Rose",
+          "opacity": 1,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "srgb:1.00000,0.17647,0.47059,1.00000",
+                  "srgb:0.77647,0.23137,0.88235,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-gray:0.35,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "blur-material": 0.08,
+      "specular": "inside",
+      "refractivity": {
+        "depth": 0.4,
+        "enabled": true,
+        "strength": 0
+      },
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.18
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.13
+      }
+    },
+    {
+      "name": "Arch",
+      "layers": [
+        {
+          "image-name": "Shackle.svg",
+          "name": "Shackle",
+          "opacity": 1,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "srgb:0.28235,0.32941,0.78039,1.00000",
+                  "srgb:0.53333,0.68627,1.00000,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "extended-gray:0.62,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "blur-material": 0.08,
+      "specular": "inside",
+      "refractivity": {
+        "depth": 0.46,
+        "enabled": true,
+        "strength": 0
+      },
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.32
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.13
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}
